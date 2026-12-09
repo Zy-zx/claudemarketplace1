@@ -1,0 +1,13 @@
+{
+  "name": "openart-marketplace",
+  "owner": {
+    "name": "Zy-zx"
+  },
+  "plugins": [
+    {
+      "name": "my-plugin",
+      "source": "./plugins/my-plugin",
+      "description": "My first claude plugin"
+    }
+  ]
+}
